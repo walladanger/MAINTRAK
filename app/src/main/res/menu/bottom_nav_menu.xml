@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/qrScannerFragment"
+        android:icon="@drawable/ic_qr_scan"
+        android:title="Scan" />
+    <item
+        android:id="@+id/chiefApprovalFragment"
+        android:icon="@drawable/ic_approval"
+        android:title="Approvals" />
+    <item
+        android:id="@+id/eventLogFragment"
+        android:icon="@drawable/ic_log"
+        android:title="Log" />
+    <item
+        android:id="@+id/exportFragment"
+        android:icon="@drawable/ic_export"
+        android:title="Export" />
+</menu>

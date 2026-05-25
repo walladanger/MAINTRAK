@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="@dimen/spacing_lg"
+    android:background="@color/md_theme_background">
+
+    <TextView android:id="@+id/tvEquipmentName"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="20sp" android:textStyle="bold"
+        android:textColor="@color/md_theme_on_surface"
+        android:gravity="center" />
+    <TextView android:id="@+id/tvEquipmentId"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="13sp" android:textColor="@color/md_theme_on_surface_variant"
+        android:layout_marginBottom="@dimen/spacing_lg" />
+
+    <ImageView android:id="@+id/imgQr"
+        android:layout_width="280dp" android:layout_height="280dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="QR Code" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnShare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="@string/share" />
+
+</LinearLayout>

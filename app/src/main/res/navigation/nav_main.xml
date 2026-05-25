@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.maintrak.app.presentation.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.maintrak.app.presentation.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboardFragment_to_equipmentDetailFragment"
+            app:destination="@id/equipmentDetailFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_qrViewerFragment"
+            app:destination="@id/qrViewerFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_addEquipmentFragment"
+            app:destination="@id/addEquipmentFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/equipmentDetailFragment"
+        android:name="com.maintrak.app.presentation.detail.EquipmentDetailFragment"
+        android:label="Equipment Detail"
+        tools:layout="@layout/fragment_equipment_detail">
+        <argument
+            android:name="equipmentId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/qrScannerFragment"
+        android:name="com.maintrak.app.presentation.qr.QRScannerFragment"
+        android:label="Scan QR"
+        tools:layout="@layout/fragment_qr_scanner">
+        <action
+            android:id="@+id/action_qrScannerFragment_to_equipmentDetailFragment"
+            app:destination="@id/equipmentDetailFragment" />
+        <action
+            android:id="@+id/action_qrScannerFragment_to_roomDetailFragment"
+            app:destination="@id/roomDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/qrViewerFragment"
+        android:name="com.maintrak.app.presentation.qr.QRViewerFragment"
+        android:label="QR Code"
+        tools:layout="@layout/fragment_qr_viewer">
+        <argument
+            android:name="equipmentId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chiefApprovalFragment"
+        android:name="com.maintrak.app.presentation.approval.ChiefApprovalFragment"
+        android:label="Pending Approvals"
+        tools:layout="@layout/fragment_chief_approval">
+        <action
+            android:id="@+id/action_chiefApprovalFragment_to_chiefApprovalDetailFragment"
+            app:destination="@id/chiefApprovalDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chiefApprovalDetailFragment"
+        android:name="com.maintrak.app.presentation.approval.ChiefApprovalDetailFragment"
+        android:label="Approve / Reject"
+        tools:layout="@layout/fragment_chief_approval_detail">
+        <argument
+            android:name="equipmentId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/hotelRoomGridFragment"
+        android:name="com.maintrak.app.presentation.hotel.HotelRoomGridFragment"
+        android:label="Hotel Rooms"
+        tools:layout="@layout/fragment_hotel_room_grid">
+        <action
+            android:id="@+id/action_hotelRoomGridFragment_to_roomDetailFragment"
+            app:destination="@id/roomDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/roomDetailFragment"
+        android:name="com.maintrak.app.presentation.hotel.RoomDetailFragment"
+        android:label="Room Detail"
+        tools:layout="@layout/fragment_room_detail">
+        <argument
+            android:name="roomNumber"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/eventLogFragment"
+        android:name="com.maintrak.app.presentation.log.EventLogFragment"
+        android:label="Event Log"
+        tools:layout="@layout/fragment_event_log" />
+
+    <fragment
+        android:id="@+id/emailLogFragment"
+        android:name="com.maintrak.app.presentation.email.EmailLogFragment"
+        android:label="Email Log"
+        tools:layout="@layout/fragment_email_log" />
+
+    <fragment
+        android:id="@+id/exportFragment"
+        android:name="com.maintrak.app.presentation.export.ExportFragment"
+        android:label="Export"
+        tools:layout="@layout/fragment_export" />
+
+    <fragment
+        android:id="@+id/addEquipmentFragment"
+        android:name="com.maintrak.app.presentation.dashboard.AddEquipmentFragment"
+        android:label="Add Equipment"
+        tools:layout="@layout/fragment_add_equipment" />
+
+    <deep_link
+        android:id="@+id/deepLinkEquipment"
+        app:uri="maintrak://eq/{equipmentId}" />
+
+    <deep_link
+        android:id="@+id/deepLinkRoom"
+        app:uri="maintrak://room/{roomNumber}" />
+
+</navigation>

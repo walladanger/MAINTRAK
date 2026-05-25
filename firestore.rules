@@ -1,0 +1,40 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function role() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+    function isChief()  { return role() == "CHIEF_ENGINEER"; }
+    function isGM()     { return role() == "GENERAL_MANAGER"; }
+    function isAdmin()  { return role() == "ADMIN"; }
+    function isHeadHK() { return role() == "HEAD_HOUSEKEEPER"; }
+    function isWriter() {
+      return role() in ["REPORTER","HOUSEKEEPER","HEAD_HOUSEKEEPER","CHIEF_ENGINEER","ADMIN"];
+    }
+
+    match /equipment/{eqId} {
+      allow read: if request.auth != null;
+      allow write: if isWriter() || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    match /maintenance_events/{eventId} {
+      allow read: if request.auth != null;
+      allow create: if isWriter();
+      allow update: if isChief() || isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    match /notifications/{notifId} {
+      allow read: if isChief() || isGM() || isAdmin() || isHeadHK();
+      allow create: if isWriter();
+      allow update: if false;
+    }
+
+    match /users/{uid} {
+      allow read: if request.auth.uid == uid || isAdmin() || isGM();
+      allow write: if isAdmin();
+    }
+  }
+}

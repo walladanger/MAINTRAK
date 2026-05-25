@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase
+google-services.json
+.firebase/
+firebase-debug.log
+
+# Functions
+functions/node_modules/
+functions/.runtimeconfig.json
+
+# Keys
+*.keystore
+*.jks
+
+# Project exclude paths
+/app/build/
+/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/

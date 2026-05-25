@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material You seed -->
+    <color name="md_theme_primary">#1A6DFF</color>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_primary_container">#D6E4FF</color>
+    <color name="md_theme_background">#0F0F0F</color>
+    <color name="md_theme_surface">#1C1C1E</color>
+    <color name="md_theme_surface_variant">#2C2C2E</color>
+    <color name="md_theme_on_surface">#E5E5EA</color>
+    <color name="md_theme_on_surface_variant">#AEAEB2</color>
+    <color name="md_theme_outline">#3A3A3C</color>
+    <color name="md_theme_error">#FF453A</color>
+
+    <!-- Status colors -->
+    <color name="status_operational">#30D158</color>
+    <color name="status_fault">#FF453A</color>
+    <color name="status_pending">#FFD60A</color>
+    <color name="status_decommissioned">#636366</color>
+
+    <!-- Notification channel colors -->
+    <color name="notif_fault">#FF453A</color>
+    <color name="notif_approval">#FFD60A</color>
+</resources>

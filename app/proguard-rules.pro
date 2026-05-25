@@ -1,0 +1,11 @@
+-keep class com.maintrak.app.domain.model.** { *; }
+-keep class com.google.firebase.** { *; }
+-keep class com.google.android.gms.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepattributes EnclosingMethod
+-keep class org.apache.poi.** { *; }
+-keep class com.journeyapps.** { *; }
+-keep class com.google.zxing.** { *; }
+-dontwarn org.apache.poi.**
+-dontwarn com.journeyapps.**

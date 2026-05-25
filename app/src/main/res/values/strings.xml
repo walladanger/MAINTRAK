@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAINTRAK</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="facility">Facility</string>
+    <string name="hotel">Hotel</string>
+    <string name="report_fault">Report Fault</string>
+    <string name="submit_completion">Submit Completion</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="qr_scan">Scan QR</string>
+    <string name="event_log">Event Log</string>
+    <string name="email_log">Email Log</string>
+    <string name="export">Export</string>
+    <string name="settings">Settings</string>
+    <string name="no_items">No items found</string>
+    <string name="operational">Operational</string>
+    <string name="needs_repair">Needs Repair</string>
+    <string name="pending_approval">Pending Approval</string>
+    <string name="total">Total</string>
+    <string name="add_equipment">Add Equipment</string>
+    <string name="fault_description">Fault Description</string>
+    <string name="completion_notes">Completion Notes</string>
+    <string name="attach_photo">Attach Photo</string>
+    <string name="confirm">Confirm</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="share">Share</string>
+    <string name="clear_signature">Clear Signature</string>
+    <string name="sign_off_notes">Sign-off Notes</string>
+    <string name="chief_approval">Chief Approval</string>
+    <string name="reauth_title">Confirm Identity</string>
+    <string name="generate_export">Generate Excel Report</string>
+</resources>

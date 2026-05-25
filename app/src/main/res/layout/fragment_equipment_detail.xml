@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
+
+        <TextView android:id="@+id/tvName"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="22sp" android:textStyle="bold"
+            android:textColor="@color/md_theme_on_surface" />
+
+        <TextView android:id="@+id/tvId"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textColor="@color/md_theme_on_surface_variant"
+            android:layout_marginTop="@dimen/spacing_xs" />
+
+        <TextView android:id="@+id/tvStatus"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginTop="@dimen/spacing_sm" />
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginVertical="@dimen/spacing_sm" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Location" android:textSize="11sp"
+            android:textColor="@color/md_theme_on_surface_variant"
+            android:textAllCaps="true" android:letterSpacing="0.1" />
+        <TextView android:id="@+id/tvLocation"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:textColor="@color/md_theme_on_surface"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Category" android:textSize="11sp"
+            android:textColor="@color/md_theme_on_surface_variant"
+            android:textAllCaps="true" android:letterSpacing="0.1" />
+        <TextView android:id="@+id/tvCategory"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:textColor="@color/md_theme_on_surface"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Department" android:textSize="11sp"
+            android:textColor="@color/md_theme_on_surface_variant"
+            android:textAllCaps="true" android:letterSpacing="0.1" />
+        <TextView android:id="@+id/tvDepartment"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:textColor="@color/md_theme_on_surface"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Last Comment" android:textSize="11sp"
+            android:textColor="@color/md_theme_on_surface_variant"
+            android:textAllCaps="true" android:letterSpacing="0.1" />
+        <TextView android:id="@+id/tvComment"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="15sp" android:textColor="@color/md_theme_on_surface"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <ImageView android:id="@+id/imgQr"
+            android:layout_width="200dp" android:layout_height="200dp"
+            android:layout_gravity="center_horizontal"
+            android:scaleType="fitCenter"
+            android:contentDescription="QR Code"
+            android:layout_marginBottom="@dimen/spacing_md" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Event History" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="@color/md_theme_on_surface"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerEvents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
